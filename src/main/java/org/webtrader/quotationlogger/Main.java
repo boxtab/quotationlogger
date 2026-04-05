@@ -6,8 +6,7 @@ public class Main
     {
         QuotationLogger quotationLogger;
 
-        try
-        {
+        try {
             quotationLogger = new QuotationLogger();
         }
         catch( Exception e )
@@ -15,8 +14,7 @@ public class Main
             throw new RuntimeException( "unable to create QuotationLogger instance", e );
         }
 
-        try
-        {
+        try {
             quotationLogger.start();
         }
         catch( Exception e )
