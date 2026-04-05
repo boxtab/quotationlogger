@@ -1,0 +1,18 @@
+version: '3.5'
+
+networks:
+  WebTrader:
+    driver: bridge
+    name: platform_WebTrader
+
+services:
+
+  quotationlogger:
+    container_name: quotationlogger
+    image: openjdk:17
+    networks:
+     - WebTrader
+    working_dir: /home
+    volumes:
+      - ./:/home
+    command: "java -jar ./out/artifacts/QuotationLogger_jar/QuotationLogger.jar"
